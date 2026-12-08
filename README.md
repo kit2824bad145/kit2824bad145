@@ -2,8 +2,7 @@
 
 <h3 align="center">
   🚀 Artificial Intelligence & Data Science Student | Python Developer | AI Enthusiast
-</h3>
-
+</h3> 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Artificial+Intelligence;Exploring+Machine+Learning+and+Deep+Learning;Building+Innovative+Technology+Solutions" />
 </p>
@@ -79,13 +78,16 @@
 - Created a responsive dashboard for real-time score visualization.
 - Implemented data storage, retrieval and analytical reporting.
 
-### 📊 2. Attendance Management System
+### 🌱 AgriMind AI – Intelligent Agricultural Decision Support System
 
-**Tech Stack:** Python | FastAPI | SQL | HTML | CSS
 
-- Developed a web-based student attendance management application.
-- Implemented student record management and attendance tracking.
-- Created report generation functionality.
+**Tech Stack:** Python | FastAPI | React.js | TensorFlow | SQL
+
+- Developed an AI-powered agricultural decision support platform.
+
+- Implemented crop disease detection, crop recommendation and yield prediction.
+
+- Integrated CNN-based image classification, soil analysis and weather insights.
 
 ---
 
